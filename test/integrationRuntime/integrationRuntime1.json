@@ -1,0 +1,12 @@
+{
+	"name": "integrationRuntime1",
+	"properties": {
+		"type": "SelfHosted",
+		"typeProperties": {
+			"linkedInfo": {
+				"resourceId": "/subscriptions/ba443683-d7b1-43d3-882c-438153902e7d/resourcegroups/rgdevsampleproject/providers/Microsoft.DataFactory/factories/adfsampleproject001/integrationruntimes/integrationRuntime1",
+				"authorizationType": "Rbac"
+			}
+		}
+	}
+}
